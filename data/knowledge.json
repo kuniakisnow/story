@@ -1,6 +1,188 @@
 {
-  "last_run": "2026-11-09T05:54:26.021829+00:00",
+  "last_run": "2026-11-16T06:01:32.394404+00:00",
   "articles": [
+    {
+      "title": "CXL™ Consortium",
+      "url": "https://www.snia.org/index%2ephp/about/alliances/cxl",
+      "source": "SNIA Blog",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:26.098004+00:00",
+      "score": 30,
+      "matched_keywords": [
+        "CXL"
+      ]
+    },
+    {
+      "title": "AI/MLGraphon Labs raises $35M for persistent graphon intelligence memory it hopes will 'accelerate progress' towards AGINovember 13, 2026",
+      "url": "https://www.blocksandfiles.com/ai-ml/2026/11/13/graphon-labs-raises-35m-for-persistent-graphon-intelligence-memory-it-hopes-will-accelerate-progress-towards-agi/5309682",
+      "source": "Blocks & Files",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:24.500792+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "AI/MLGraphon Labs raises $35M for persistent graphon intelligence memory it hopes will 'accelerate progress' towards AGINovember 13, 2026",
+      "url": "https://www.blocksandfiles.com/ai-ml/2026/11/13/graphon-labs-raises-35m-for-persistent-graphon-intelligence-memory-it-hopes-will-accelerate-progress-towards-agi/5309682",
+      "source": "Blocks & Files",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:24.500800+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "FLASHHPE's hybrid Cray E2000 supercomputing storage hustlerNovember 13, 2026",
+      "url": "https://www.blocksandfiles.com/flash/2026/11/13/hpes-hybrid-cray-e2000-supercomputing-storage-hustler/5309642",
+      "source": "Blocks & Files",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:24.500805+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "FLASHHPE's hybrid Cray E2000 supercomputing storage hustlerNovember 13, 2026",
+      "url": "https://www.blocksandfiles.com/flash/2026/11/13/hpes-hybrid-cray-e2000-supercomputing-storage-hustler/5309642",
+      "source": "Blocks & Files",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:24.500810+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Cerebras Readies CS-5 Systems For 2027 Launch As It Bags Another HyperscalerNovember 14, 2026",
+      "url": "https://www.nextplatform.com/compute/2026/11/14/cerebras-readies-cs-5-systems-for-2027-launch-as-it-bags-another-hyperscaler/5309932",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:25.248609+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Cerebras Readies CS-5 Systems For 2027 Launch As It Bags Another HyperscalerNovember 14, 2026",
+      "url": "https://www.nextplatform.com/compute/2026/11/14/cerebras-readies-cs-5-systems-for-2027-launch-as-it-bags-another-hyperscaler/5309932",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:25.248614+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "AIThe Nvidia Machine Is Self-Sustaining – And Was Already Facing A Tougher FutureNovember 12, 2026",
+      "url": "https://www.nextplatform.com/ai/2026/11/12/the-nvidia-machine-is-self-sustaining-and-was-already-facing-a-tougher-future/5309473",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:25.248618+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "AIThe Nvidia Machine Is Self-Sustaining – And Was Already Facing A Tougher FutureNovember 12, 2026",
+      "url": "https://www.nextplatform.com/ai/2026/11/12/the-nvidia-machine-is-self-sustaining-and-was-already-facing-a-tougher-future/5309473",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:25.248631+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "CLOUDCoreWeave Is Accelerating To Escape Velocity Thanks To GPU ShortagesNovember 12, 2026",
+      "url": "https://www.nextplatform.com/cloud/2026/11/12/coreweave-is-accelerating-to-escape-velocity-thanks-to-gpu-shortages/5309222",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:25.248637+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "CLOUDCoreWeave Is Accelerating To Escape Velocity Thanks To GPU ShortagesNovember 12, 2026",
+      "url": "https://www.nextplatform.com/cloud/2026/11/12/coreweave-is-accelerating-to-escape-velocity-thanks-to-gpu-shortages/5309222",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:25.248643+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "COMPUTEHow The \"Venice\" Epycs Measure Up Against Prior AMD Server CPUsNovember 10, 2026",
+      "url": "https://www.nextplatform.com/compute/2026/11/10/how-the-venice-epycs-measure-up-against-prior-amd-server-cpus/5308901",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:25.248647+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "COMPUTEHow The \"Venice\" Epycs Measure Up Against Prior AMD Server CPUsNovember 10, 2026",
+      "url": "https://www.nextplatform.com/compute/2026/11/10/how-the-venice-epycs-measure-up-against-prior-amd-server-cpus/5308901",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:25.248653+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Mission and Vision",
+      "url": "https://www.snia.org/index%2ephp/about-snia",
+      "source": "SNIA Blog",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:26.097970+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "History of SNIA",
+      "url": "https://www.snia.org/index%2ephp/history-of-snia",
+      "source": "SNIA Blog",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:26.097987+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Board of Directors",
+      "url": "https://www.snia.org/index%2ephp/board-directors",
+      "source": "SNIA Blog",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:26.097992+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Technical Council",
+      "url": "https://www.snia.org/index%2ephp/board-directors?tab=tab1",
+      "source": "SNIA Blog",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:26.097996+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "SNIA Alliance Program",
+      "url": "https://www.snia.org/index%2ephp/about/alliances",
+      "source": "SNIA Blog",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:26.098000+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Fibre Channel Industry Association (FCIA)",
+      "url": "https://www.snia.org/index%2ephp/about/alliances/fcia",
+      "source": "SNIA Blog",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:26.098014+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Open Compute Project",
+      "url": "https://www.snia.org/index%2ephp/about/alliances/ocp",
+      "source": "SNIA Blog",
+      "category": "storage",
+      "fetched_at": "2026-11-16T06:01:26.098019+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
     {
       "title": "FLASHStorage news ticker - 6 NovemberNovember 6, 2026",
       "url": "https://www.blocksandfiles.com/flash/2026/11/06/storage-news-ticker-6-november/5308146",
