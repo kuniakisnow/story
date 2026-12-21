@@ -1,6 +1,179 @@
 {
-  "last_run": "2026-12-14T13:42:34.368975+00:00",
+  "last_run": "2026-12-21T05:07:55.228899+00:00",
   "articles": [
+    {
+      "title": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
+      "url": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
+      "source": "Phoronix",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:44.182477+00:00",
+      "score": 30,
+      "matched_keywords": [
+        "CXL"
+      ]
+    },
+    {
+      "title": "Storage news ticker - 18 DecemberDecember 18, 2026",
+      "url": "https://www.blocksandfiles.com/ai-ml/2026/12/18/storage-news-ticker-18-december/5317734",
+      "source": "Blocks & Files",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:43.549137+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Storage news ticker - 18 DecemberDecember 18, 2026",
+      "url": "https://www.blocksandfiles.com/ai-ml/2026/12/18/storage-news-ticker-18-december/5317734",
+      "source": "Blocks & Files",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:43.549142+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "DATA MANAGEMENTPanzura gives AI agents permission-controlled access to its dataDecember 18, 2026",
+      "url": "https://www.blocksandfiles.com/data-management/2026/12/18/panzura-gives-ai-agents-permission-controlled-access-to-its-data/5317712",
+      "source": "Blocks & Files",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:43.549146+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "DATA MANAGEMENTPanzura gives AI agents permission-controlled access to its dataDecember 18, 2026",
+      "url": "https://www.blocksandfiles.com/data-management/2026/12/18/panzura-gives-ai-agents-permission-controlled-access-to-its-data/5317712",
+      "source": "Blocks & Files",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:43.549152+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "GNU Linux-Libre 7.4 Released, \"Free The Firmware\" Call To Reverse Engineer More Firmware",
+      "url": "https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu",
+      "source": "Phoronix",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:44.182460+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "GNU Linux-Libre 7.4 Released, \"Free The Firmware\" Call To Reverse Engineer More Firmware",
+      "url": "https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu",
+      "source": "Phoronix",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:44.182465+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
+      "url": "https://www.phoronix.com/news/Linux-7.4-Released",
+      "source": "Phoronix",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:44.182469+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
+      "url": "https://www.phoronix.com/news/Linux-7.4-Released",
+      "source": "Phoronix",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:44.182474+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "NetApp Builds Out Lustre Storage As AI, HPC Workload Demands GrowDecember 18, 2026",
+      "url": "https://www.nextplatform.com/store/2026/12/18/netapp-builds-out-lustre-storage-as-ai-hpc-workload-demands-grow/5317752",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:44.534118+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "NetApp Builds Out Lustre Storage As AI, HPC Workload Demands GrowDecember 18, 2026",
+      "url": "https://www.nextplatform.com/store/2026/12/18/netapp-builds-out-lustre-storage-as-ai-hpc-workload-demands-grow/5317752",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:44.534124+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Oracle Cloud Revenues Finally On Track To Surpass Cloud CapexDecember 17, 2026",
+      "url": "https://www.nextplatform.com/cloud/2026/12/17/oracle-cloud-revenues-finally-on-track-to-surpass-cloud-capex/5317465",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:44.534129+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Oracle Cloud Revenues Finally On Track To Surpass Cloud CapexDecember 17, 2026",
+      "url": "https://www.nextplatform.com/cloud/2026/12/17/oracle-cloud-revenues-finally-on-track-to-surpass-cloud-capex/5317465",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:44.534134+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "The Parallel Universes Of Transaction And Token Processing Price WarsDecember 15, 2026",
+      "url": "https://www.nextplatform.com/ai/2026/12/15/the-parallel-universes-of-transaction-and-token-processing-price-wars/5316805",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:44.534137+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "The Parallel Universes Of Transaction And Token Processing Price WarsDecember 15, 2026",
+      "url": "https://www.nextplatform.com/ai/2026/12/15/the-parallel-universes-of-transaction-and-token-processing-price-wars/5316805",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:44.534142+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "To Infinity And Beyond With AI Server Spending!December 15, 2026",
+      "url": "https://www.nextplatform.com/compute/2026/12/15/to-infinity-and-beyond-with-ai-server-spending/5316581",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:44.534146+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "To Infinity And Beyond With AI Server Spending!December 15, 2026",
+      "url": "https://www.nextplatform.com/compute/2026/12/15/to-infinity-and-beyond-with-ai-server-spending/5316581",
+      "source": "The Next Platform",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:44.534150+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "PCI-SIG Compliance Workshop #143",
+      "url": "https://pcisig.com/events/pci-sig-compliance-workshop-143",
+      "source": "PCI-SIG Blog",
+      "category": "storage",
+      "fetched_at": "2026-12-21T05:07:45.719030+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Register for a short course.Don't miss your opportunity to learn from industry experts.",
+      "url": "https://www.ofcconference.org/program/short-courses",
+      "source": "OFC Conference",
+      "category": "optical",
+      "fetched_at": "2026-12-21T05:07:50.432032+00:00",
+      "score": 0,
+      "matched_keywords": []
+    },
     {
       "title": "Distributed Replicated Block Device \"DRBD\" Being Revived In Linux 7.5",
       "url": "https://www.phoronix.com/news/Linux-7.5-DRBD",
